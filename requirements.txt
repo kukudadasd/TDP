@@ -1,0 +1,15 @@
+python==3.12.3
+torch==2.5.1
+torch-geometric==2.7.0
+transformers==4.57.3
+numpy==1.26.4
+pandas==2.3.3
+networkx==3.4.2
+igraph==1.0.0
+openai==2.15.0
+tqdm==4.67.1
+gritlm==1.0.2
+litellm==1.80.16
+boto3==1.42.27
+tenacity==9.1.2
+filelock==3.16.1
